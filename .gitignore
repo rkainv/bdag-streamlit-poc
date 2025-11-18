@@ -1,0 +1,12 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+config.toml
+rsa_key.p8
+
+# Virtual environments
+.venv
